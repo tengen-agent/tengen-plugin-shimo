@@ -106,11 +106,11 @@ src/
 
 ```bash
 # 静态类型检查
-bun run check
+pnpm run check
 
 # 运行自动化测试套件（Vitest）
-node ./node_modules/vitest/vitest.mjs run
+pnpm run test
 
 # 生产环境编译构建与插件打包
-bun run build
+pnpm run build
 ```

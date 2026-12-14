@@ -7,6 +7,6 @@ export default defineConfig({
     tailwindcss(),
     tengenPluginFederation({ name: "shimo_reader", entry: "./src/index.tsx", hostThemeUi: true })
   ],
-  esbuild: { jsx: "automatic", jsxImportSource: "react" },
+  oxc: { jsx: { runtime: "automatic", importSource: "react" } },
   resolve: { dedupe: ["react", "react-dom"] }
 });
